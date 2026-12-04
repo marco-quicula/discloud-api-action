@@ -1,5 +1,5 @@
 # Discloud API Action [![image](https://github.com/user-attachments/assets/528238b4-547e-4d9e-953d-78c1df182210)](https://discloud.com)
-[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](https://github.com/marco-quicula/.github/blob/main/CODE_OF_CONDUCT.md)
 ![GitHub](https://img.shields.io/github/license/marco-quicula/discloud-api-action)
 
 Automate operations on Discloud with this GitHub Action: manage applications, upload files, and monitor status in streamlined workflows.
@@ -80,9 +80,9 @@ This project is licensed under the [Apache License 2.0](https://www.apache.org/l
 ![GitHub](https://img.shields.io/github/license/marco-quicula/discloud-api-action)
 
 ## Code of Conduct
-This project adheres to the [Contributor Covenant](https://www.contributor-covenant.org). You can view the full text of our **_[Code of Conduct]_** in the specific tab of this project.
+This project adheres to the [Contributor Covenant](https://www.contributor-covenant.org). You can view the full text of our **_[Code of Conduct](https://github.com/marco-quicula/.github/blob/main/CODE_OF_CONDUCT.md)_**.
 
-[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](https://github.com/marco-quicula/.github/blob/main/CODE_OF_CONDUCT.md)
 
 ## Acknowledgements
 Special thanks to DisCloud for their amazing API.
